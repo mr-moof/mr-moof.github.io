@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flex 5x5 — Barbell Training Log</title>
+  <style>
+    :root {
+      --bg: #111318;
+      --card: #1b1f27;
+      --border: #2c3340;
+      --text: #f5f7fa;
+      --muted: #9ea7b8;
+      --accent: #e53935;
+      --link: #4fc3f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    h1 { margin: 0 0 8px; font-size: 2.2rem; }
+    .tagline { color: var(--muted); font-size: 1.1rem; margin: 0 0 28px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--text); }
+    ul { margin: 0; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 32px; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Flex 5x5</h1>
+    <p class="tagline">An offline-first Android barbell strength log with optional Google Drive backup.</p>
+
+    <div class="card">
+      <h2>Built for the Gym Floor</h2>
+      <ul>
+        <li><strong>Classic 5×5 &amp; custom rotations:</strong> Start with A/B 5×5 or add C/D/custom workout days and repeating cycles (e.g. A → B → A → C → A → B → A → D).</li>
+        <li><strong>Hands-free progression:</strong> Automatic increments, repeat-on-miss, stall auto-deloads, warm-up ladders, and an equipment-aware visual plate calculator.</li>
+        <li><strong>Reliable rest timer &amp; reminders:</strong> Lock-screen countdown rest timer, fixed or rolling training reminders, and configurable overdue alerts.</li>
+        <li><strong>Your data stays yours:</strong> Everything is stored locally on your phone, with optional sync to your own Google Drive and optional write-only Health Connect logging. No developer servers, no ads, no tracking.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Privacy &amp; Support</h2>
+      <p style="margin:0;color:var(--muted);">
+        Read the full <a href="./privacy.html">Privacy Policy</a> for details on how Flex 5x5 handles local data, Google Drive backup, and Health Connect.
+      </p>
+    </div>
+
+    <footer>
+      Flex 5x5 · Android (<code>io.github.mrmoof.flex5x5</code>)
+    </footer>
+  </main>
+</body>
+</html>
