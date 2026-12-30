@@ -37,6 +37,8 @@
       margin-bottom: 16px;
     }
     h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--text); }
+    p { margin: 0 0 10px; color: var(--muted); }
+    p:last-child { margin-bottom: 0; }
     ul { margin: 0; padding-left: 20px; color: var(--muted); }
     li { margin-bottom: 6px; }
     a { color: var(--link); text-decoration: none; }
@@ -47,27 +49,41 @@
 <body>
   <main>
     <h1>Flex 5x5</h1>
-    <p class="tagline">An offline-first Android barbell strength log with optional Google Drive backup.</p>
+    <p class="tagline">An offline-first, open-source Android barbell strength log with optional Google Drive backup — 100% free forever.</p>
 
     <div class="card">
       <h2>Built for the Gym Floor</h2>
       <ul>
-        <li><strong>Classic 5×5 &amp; custom rotations:</strong> Start with A/B 5×5 or add C/D/custom workout days and repeating cycles (e.g. A → B → A → C → A → B → A → D).</li>
-        <li><strong>Hands-free progression:</strong> Automatic increments, repeat-on-miss, stall auto-deloads, warm-up ladders, and an equipment-aware visual plate calculator.</li>
+        <li><strong>Classic 5&times;5 &amp; custom rotations:</strong> Start with A/B 5&times;5 or add C/D/custom workout days and repeating cycles (e.g. A &rarr; B &rarr; A &rarr; C &rarr; A &rarr; B &rarr; A &rarr; D).</li>
+        <li><strong>Hands-free progression:</strong> Automatic increments, repeat-on-miss, rep ranges, stall auto-deloads, warm-up ladders, and an equipment-aware visual plate calculator.</li>
         <li><strong>Reliable rest timer &amp; reminders:</strong> Lock-screen countdown rest timer, fixed or rolling training reminders, and configurable overdue alerts.</li>
-        <li><strong>Your data stays yours:</strong> Everything is stored locally on your phone, with optional sync to your own Google Drive and optional write-only Health Connect logging. No developer servers, no ads, no tracking.</li>
+        <li><strong>Your data stays yours:</strong> Everything is stored locally on your phone, with optional sync to your own Google Drive, CSV import/export (including StrongLifts), and optional write-only Health Connect logging. No developer servers, no ads, no tracking.</li>
       </ul>
     </div>
 
     <div class="card">
+      <h2>Always Free — Built Just for Fun</h2>
+      <p>
+        Flex 5x5 is a personal project released just for the fun of it. Every feature will
+        <strong>always be completely free to use</strong> — we will never charge for any features,
+        premium or otherwise, and there are no ads, paywalls, or subscriptions (beyond any optional,
+        voluntary donation link if ever offered).
+      </p>
+      <p>
+        The source code is licensed under <strong>GNU GPL v3.0</strong>, so anyone is welcome to
+        clone or fork it while keeping improvements open for everyone.
+      </p>
+    </div>
+
+    <div class="card">
       <h2>Privacy &amp; Support</h2>
-      <p style="margin:0;color:var(--muted);">
+      <p>
         Read the full <a href="./privacy.html">Privacy Policy</a> for details on how Flex 5x5 handles local data, Google Drive backup, and Health Connect.
       </p>
     </div>
 
     <footer>
-      Flex 5x5 · Android (<code>io.github.mrmoof.flex5x5</code>)
+      Flex 5x5 &middot; Android (<code>io.github.mrmoof.flex5x5</code>) &middot; GNU GPL v3.0
     </footer>
   </main>
 </body>
